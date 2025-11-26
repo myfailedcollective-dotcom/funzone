@@ -1,0 +1,553 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Noto Sans Kannada'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Sad Boy Funzone - Anime Edition&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Load Tailwind CSS --&gt;&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Use a bold, yet friendly font, keeping Inter for readability --&gt;&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- FontAwesome for social media icons --&gt;&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Define Anime Aesthetic Colors and Background */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #150030; /* Deep Muted Purple/Black */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Bold Anime/Manga Outline (Thick, Clean) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.anime-outline {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow:<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>-3px -3px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>3px -3px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>-3px 3px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>3px 3px 0 #000;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Main Content Panel Style (Rounded, Soft Glow) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.anime-panel {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Soft gradient background: deep purple to muted black */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #2A0055 0%, #150030 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>@apply border-4 border-black rounded-3xl p-6 shadow-xl;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Smooth animation */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.anime-panel:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Soft Pink/Purple Glow on hover */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 15px rgba(255, 105, 180, 0.5), 0 0 30px rgba(255, 105, 180, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-4px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Hero Section Background &amp; Motion Line Effect */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.manga-motion-bg {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle at center, #350070 0%, #1A0033 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.manga-motion-bg::before {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Simple overlay to simulate speed lines or energy */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-image: repeating-linear-gradient(</p>
+<p class="p1"><span class="Apple-converted-space">                </span>45deg,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>rgba(255, 105, 180, 0.1), /* Neon Pink */</p>
+<p class="p1"><span class="Apple-converted-space">                </span>rgba(255, 105, 180, 0.1) 1px,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transparent 1px,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transparent 20px</p>
+<p class="p1"><span class="Apple-converted-space">            </span>);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: move-lines 10s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.3;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes move-lines {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { background-position: 0 0; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { background-position: 200px 200px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Generator Section Background with speed lines and neon focus */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.image-generator-bg {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle at center, #350070 0%, #000000 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #FF69B4; /* Neon Pink border */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.image-generator-bg::before {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Fast, tight speed lines (manga effect) */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-image: repeating-linear-gradient(</p>
+<p class="p1"><span class="Apple-converted-space">                </span>90deg,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>rgba(255, 105, 180, 0.3),<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>rgba(255, 105, 180, 0.3) 2px,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transparent 2px,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>transparent 10px</p>
+<p class="p1"><span class="Apple-converted-space">            </span>);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: move-lines-fast 0.5s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes move-lines-fast {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { background-position: 0 0; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { background-position: 10px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Stylish CTA Button (Clean, Outlined) */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.anime-cta {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>@apply font-black py-4 px-10 rounded-full text-xl tracking-wider<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                   </span>bg-pink-500 text-black border-4 border-black shadow-[4px_4px_0px_0px_#FFD700];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.15s ease-out;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.anime-cta:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>@apply shadow-none translate-x-1 translate-y-1 bg-pink-400;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Frown Logo SVG styling - Neon Accent */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.frown-logo {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>filter: drop-shadow(0 0 5px #FF69B4);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Style for the Emoji game icons */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.game-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3rem; /* Large emoji size */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Style for Header Logo Emoji - TARGETED FOR CHANGE */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header-logo-emoji {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3rem; /* Increased size */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #FF69B4; /* NEON PINK color */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/* Outline to make it pop */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow:<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>-2px -2px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>2px -2px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>-2px 2px 0 #000,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>2px 2px 0 #000;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="min-h-screen"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Simple Header / Nav --&gt;&lt;header class="p-4 border-b border-pink-500/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- HEADER LOGO: Pink and Larger Frown Emoji --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="text-3xl font-black text-pink-500 tracking-tighter anime-outline flex items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="header-logo-emoji"&gt;<span class="s1">🙁</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="ml-2"&gt;MY FAILED COLLECTIVE&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://www.myfailedcollective.com/" target="_blank" class="text-sm font-bold text-white hover:text-pink-500 transition duration-150 mr-4"&gt;Home&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://opensea.io/collection/sad-boy-nft-1" target="_blank" class="text-sm font-bold text-white hover:text-pink-500 transition duration-150"&gt;NFTs&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="max-w-7xl mx-auto p-4 md:p-8 space-y-12"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 1. Hero Section (Top Banner) --&gt;&lt;section class="anime-panel manga-motion-bg border-pink-500 !p-12 md:!p-20 text-center relative"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Sad Boy Character Placeholder (Anime Style) - Replaced (<span class="s2">ಥ</span>_<span class="s2">ಥ</span>) with <span class="s1">🙁</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-32 h-32 mx-auto mb-6 bg-pink-500 rounded-full border-4 border-black flex items-center justify-center text-5xl font-bold text-white anime-outline shadow-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span><span class="s1">🙁</span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 class="text-6xl md:text-8xl font-black text-white anime-outline leading-tight mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>WELCOME TO THE &lt;span class="text-yellow-300"&gt;SAD BOY&lt;/span&gt; FUNZONE</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="mt-4 mb-10 text-xl font-medium text-white/80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Where failing is just part of the adventure. Get started now!</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="anime-cta anime-outline"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>ENTER FUNZONE</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 2. Game Selection (Main Hub) - 4 Tiles --&gt;&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-3xl font-black text-pink-500 mb-6 anime-outline text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>The Games: Quick Fails &amp; High Scores</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Game Card 1: Sad Bucks Stack Game --&gt;&lt;div class="anime-panel text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- REPLACED IMAGE with Emoji --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="game-icon mx-auto"&gt;<span class="s1">💰</span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-black text-yellow-300 mb-1"&gt;Sad Bucks Stack Game&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Manga Speech Bubble Style for Title --&gt;&lt;div class="text-xs font-bold bg-pink-500 text-black py-1 px-3 rounded-full inline-block mb-3 border-2 border-black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>It's fine if it falls!</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-300 h-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Stack wobbly bucks until the inevitable collapse.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- UPDATED TO A LINK --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://ohara.ai/mini-apps/57ffa0ff-0804-4119-ae42-9e37cb49d62a" target="_blank" class="anime-cta py-2 px-6 text-base mt-4 w-full !bg-yellow-300 !text-black block text-center"&gt;Play Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Game Card 2: Sad Stamp Collector Game --&gt;&lt;div class="anime-panel text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- REPLACED IMAGE with Emoji --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="game-icon mx-auto"&gt;<span class="s1">📬</span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-black text-pink-500 mb-1"&gt;Sad Stamp Collector Game&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs font-bold bg-yellow-300 text-black py-1 px-3 rounded-full inline-block mb-3 border-2 border-black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Collect 'em all!</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-300 h-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Match rare, crying stamps before hope runs out.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- UPDATED TO A LINK --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://ohara.ai/mini-apps/25f48530-7f01-49d4-8fd6-2b549814bfc4" target="_blank" class="anime-cta py-2 px-6 text-base mt-4 w-full !bg-yellow-300 !text-black block text-center"&gt;Play Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Game Card 3: Sad Boy Car Hunt --&gt;&lt;div class="anime-panel text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- REPLACED IMAGE with Emoji --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="game-icon mx-auto"&gt;<span class="s1">🚗</span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-black text-lime-400 mb-1"&gt;Sad Boy Car Hunt&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs font-bold bg-pink-500 text-black py-1 px-3 rounded-full inline-block mb-3 border-2 border-black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Slightly less losing!</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-300 h-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Drift through sad town in the yellow-and-black Sad Boy Mustang, chasing down Jeff Bozo’s cloned Bobs.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- UPDATED TO A LINK --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://gd.games/games/e2e0fca2-495b-461b-9785-d204d4925cf9" target="_blank" class="anime-cta py-2 px-6 text-base mt-4 w-full !bg-yellow-300 !text-black block text-center"&gt;Play Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Game Card 4: Sad Cat's Star Quest --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="anime-panel text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- REPLACED IMAGE with Emoji --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="game-icon mx-auto"&gt;<span class="s1">🪐</span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4 class="text-xl font-black text-white mb-1"&gt;Sad Cat's Star Quest&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs font-bold bg-yellow-300 text-black py-1 px-3 rounded-full inline-block mb-3 border-2 border-black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Space is lonely!</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm text-gray-300 h-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Guide a melancholic feline through a void of cosmic despair.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- UPDATED TO A LINK --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://www.myfailedcollective.com/sad-cats-star-quest" target="_blank" class="anime-cta py-2 px-6 text-base mt-4 w-full !bg-yellow-300 !text-black block text-center"&gt;Play Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 3. Daily Reward Section --&gt;&lt;section class="anime-panel !bg-pink-500 border-yellow-300 border-4 shadow-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col sm:flex-row items-center justify-between"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Anime Sad Boy Placeholder (Excited/Chibi style) --&gt;&lt;div class="w-12 h-12 bg-black rounded-full border-2 border-white flex items-center justify-center text-xl font-bold text-yellow-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span><span class="s1">✨</span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- FIXED: Changed text-black to text-yellow-300 --&gt;&lt;p class="text-sm font-bold text-yellow-300 uppercase"&gt;Daily Reward&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-xl font-black text-white anime-outline"&gt;Sad Stamp Claim Active!&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center mt-4 sm:mt-0 space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Text color is already set to text-yellow-300 for the description --&gt;&lt;p class="text-xs text-yellow-300 font-semibold max-w-[200px] text-right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Score 200+ in Sad Bucks Stack to earn 1 Sad Stamp (max 1 per day).</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- UPDATED TO A LINK --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;a href="https://manifold.xyz/@myfailedcollective-/id/4156090608" target="_blank" class="anime-cta py-2 px-4 text-sm !bg-black !text-yellow-300 !shadow-[2px_2px_0px_0px_#150030]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>How It Works</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 4. Sad Boy Generator (NEW MINI-APP SECTION) --&gt;&lt;section id="generator" class="anime-panel image-generator-bg border-pink-500 !p-8 md:!p-10 relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="relative z-10 grid grid-cols-1 md:grid-cols-3 items-center gap-8"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Generator Image Column (Left) --&gt;&lt;div class="col-span-1 text-center md:text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="w-24 h-24 mx-auto md:mx-0 bg-yellow-300 rounded-full border-4 border-black flex items-center justify-center text-5xl font-extrabold text-black anime-outline shadow-lg transform rotate-[-5deg]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>( •̀\_•́ )</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-pink-500 font-bold mt-2"&gt;SAD BOY ARTIST&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Generator UI Column (Center &amp; Right) --&gt;&lt;div class="col-span-2 space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-4xl font-black text-white anime-outline leading-tight"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>SAD BOY &lt;span class="text-pink-500"&gt;GENERATOR&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-md font-medium text-gray-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Upload your Sad Boy image and watch Gemini spit out random comical moments.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col sm:flex-row items-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label for="imageUpload" class="relative flex-1 w-full flex items-center justify-center py-3 px-4 bg-black/50 border-2 border-yellow-300 rounded-xl cursor-pointer hover:bg-black/70 transition"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="file" id="imageUpload" accept="image/*" class="hidden" onchange="document.getElementById('fileName').textContent = this.files[0] ? this.files[0].name : 'No file selected'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span id="fileName" class="text-yellow-300 font-bold text-sm truncate"&gt;Select Image File...&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/label&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button id="generateBtn" class="anime-cta py-3 px-6 text-base w-full sm:w-auto flex-shrink-0" onclick="generateSadBoy()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>GENERATE MY SAD BOY</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-gray-400 italic pt-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>For entertainment only. Results are chaotic—just like us.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="loadingIndicator" class="hidden text-center text-pink-500 font-bold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Generating Sadness... Please wait.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Custom Modal for Image Display (Replaces alert()) --&gt;&lt;div id="imageModal" class="fixed inset-0 bg-black bg-opacity-80 z-50 hidden items-center justify-center p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-[#150030] anime-panel border-pink-500 p-6 max-w-lg w-full relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="absolute top-2 right-4 text-white text-2xl font-bold" onclick="document.getElementById('imageModal').classList.add('hidden')"&gt;&amp;times;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h4 class="2xl font-black text-yellow-300 anime-outline mb-4"&gt;Your Comical Sad Boy:&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;img id="generatedImage" src="" alt="Generated Sad Boy" class="w-full h-auto max-h-96 object-contain rounded-lg border-4 border-pink-500 mb-4 mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-sm text-gray-300 mb-4"&gt;Share this magnificent failure!&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Social Share Buttons --&gt;&lt;div class="flex justify-center space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="bg-blue-500 text-white py-2 px-4 rounded-full flex items-center space-x-2 hover:bg-blue-600 transition" onclick="shareOnX()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fab fa-x-twitter"&gt;&lt;/i&gt; &lt;span&gt;Share on X&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button class="bg-blue-700 text-white py-2 px-4 rounded-full flex items-center space-x-2 hover:bg-blue-800 transition" onclick="shareOnFacebook()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;i class="fab fa-facebook-f"&gt;&lt;/i&gt; &lt;span&gt;Share on Facebook&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- 5. Footer --&gt;&lt;footer class="bg-black p-8 mt-12 border-t-4 border-pink-500/80"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Sad Boy Branding / Logo --&gt;&lt;div class="flex items-center mb-4 md:mb-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Frown Face SVG Logo (Soft Neon Pink Glow) --&gt;&lt;svg class="frown-logo w-10 h-10 mr-3 text-pink-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;circle cx="12" cy="12" r="10"&gt;&lt;/circle&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;path d="M8 9h.01"&gt;&lt;/path&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;path d="M16 9h.01"&gt;&lt;/path&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;path d="M16 16s-1.5-2-4-2-4 2-4 2"&gt;&lt;/path&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-lg font-black text-white tracking-wider"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>MyFailedCollective.com</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Links --&gt;&lt;div class="space-x-4 mb-4 md:mb-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://manifold.xyz/@myfailedcollective-/id/4185051376" target="_blank" class="text-yellow-300 hover:text-pink-500 transition duration-150"&gt;Mint Page&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-gray-700"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://discord.gg/YAPfyt37" target="_blank" class="text-yellow-300 hover:text-pink-500 transition duration-150"&gt;Discord&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="text-gray-700"&gt;|&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://x.com/SAD_BOYNFT" target="_blank" class="text-yellow-300 hover:text-pink-500 transition duration-150"&gt;Socials&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Copyright --&gt;&lt;p class="text-xs text-gray-700"&gt;© 2025 MyFailedCollective – Sad Boy Universe. All rights reserved.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Changed model to gemini-2.5-flash-image-preview</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const apiKey = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image-preview:generateContent?key=${apiKey}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Utility to convert file to base64</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function fileToBase64(file) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return new Promise((resolve, reject) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const reader = new FileReader();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Ensure to capture file MIME type for the API payload</p>
+<p class="p1"><span class="Apple-converted-space">                </span>reader.onload = () =&gt; resolve({ data: reader.result.split(',')[1], mimeType: file.type });</p>
+<p class="p1"><span class="Apple-converted-space">                </span>reader.onerror = error =&gt; reject(error);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>reader.readAsDataURL(file);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Exponential backoff retry mechanism for API calls</p>
+<p class="p1"><span class="Apple-converted-space">        </span>async function fetchWithRetry(url, options, maxRetries = 5) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; maxRetries; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const response = await fetch(url, options);</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (response.ok) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>return response;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Stop retrying immediately for permanent authentication errors (401, 403)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (response.status === 401 || response.status === 403) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const errorBody = await response.text();</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>// Throw a specific error that will be caught and displayed in the modal</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>throw new Error(`Authentication Error: API call failed with status ${response.status}. Check key/permissions. Response body: ${errorBody}`);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Handle rate limits (429) or other API server errors (5xx)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (response.status !== 429) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const errorText = await response.text();</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>throw new Error(`API returned status ${response.status}: ${errorText || response.statusText}`);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// If it is a 429, the loop will continue to retry.</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// If the error is an explicit throw (like 401/403 or API status error), re-throw it to exit the retry loop</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (error.message.includes('Authentication Error') || error.message.includes('API returned status')) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>throw error;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// Otherwise, log the network/transient failure and continue the retry loop</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>console.error('Fetch attempt failed (transient):', error.message);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>await new Promise(resolve =&gt; setTimeout(resolve, delay));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>throw new Error('API request failed after maximum retries. Check network connection.');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>async function generateSadBoy() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const fileInput = document.getElementById('imageUpload');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const loadingIndicator = document.getElementById('loadingIndicator');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const generateBtn = document.getElementById('generateBtn');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (fileInput.files.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showModal('Error', 'Please upload a Sad Boy image first!');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const file = fileInput.files[0];</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Show loading and disable button</p>
+<p class="p1"><span class="Apple-converted-space">            </span>loadingIndicator.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>generateBtn.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>generateBtn.textContent = 'GENERATING...';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Get image data and mime type</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const { data: base64ImageData, mimeType } = await fileToBase64(file);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const userPrompt = `Generate a comical, highly expressive, anime-style Sad Boy character in a random chaotic situation, based on the provided input image. Ensure thick black outlines, neon pink and yellow accents, and flat colors. The resulting character must be failing dramatically.`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// --- NEW PAYLOAD STRUCTURE for gemini-2.5-flash-image-preview:generateContent ---</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const payload = {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>contents: [{</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>parts: [</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>{ text: userPrompt },</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>inlineData: {</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>mimeType: mimeType, // Use actual file mime type</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>data: base64ImageData</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}],</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>generationConfig: {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>responseModalities: ['TEXT', 'IMAGE']</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                </span>};</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const response = await fetchWithRetry(apiUrl, {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>method: 'POST',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>headers: { 'Content-Type': 'application/json' },</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>body: JSON.stringify(payload)</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const result = await response.json();</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// --- NEW RESPONSE PARSING for gemini-2.5-flash-image-preview ---</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const base64Data = result?.candidates?.[0]?.content?.parts?.find(p =&gt; p.inlineData)?.inlineData?.data;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const outputMimeType = result?.candidates?.[0]?.content?.parts?.find(p =&gt; p.inlineData)?.inlineData?.mimeType || 'image/png';</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (base64Data) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const imageUrl = `data:${outputMimeType};base64,${base64Data}`;</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>// Show the generated image in the custom modal</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>const generatedImage = document.getElementById('generatedImage');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>generatedImage.src = imageUrl;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>document.getElementById('imageModal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>document.getElementById('imageModal').classList.add('flex'); // Show modal</p>
+<p class="p2"><span class="Apple-converted-space">                        </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>// Store the image URL for sharing (since direct upload isn't client-side feasible)</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>document.getElementById('generatedImage').dataset.imageUrl = imageUrl;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>showModal('Generation Failed', 'Gemini failed to generate a chaotic Sad Boy. Try a different image or prompt. Check console for details.');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>console.error('API Response Error: No base64 image data found.', result);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// The error object now contains the specific 401/403 message from fetchWithRetry</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showModal('System Error', `A catastrophic failure occurred: ${error.message}.`);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>console.error('Generation Error:', error);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} finally {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Hide loading and re-enable button</p>
+<p class="p1"><span class="Apple-converted-space">                </span>loadingIndicator.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>generateBtn.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>generateBtn.textContent = 'GENERATE MY SAD BOY';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showModal(title, message) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('imageModal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const generatedImage = document.getElementById('generatedImage');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelector('#imageModal h4').textContent = title;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelector('#imageModal p').textContent = message;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>generatedImage.src = 'https://placehold.co/400x400/FF69B4/000000?text=FAIL';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>modal.classList.add('flex');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Social Sharing Functions ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function shareOnX() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const currentUrl = window.location.href; // Get the current page URL</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const sadBoyMessage = encodeURIComponent("Just generated my ultimate Sad Boy persona in the MyFailedCollective Funzone! <span class="s1">😂</span> This is peak melancholy. Join the chaos!");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const hashtags = encodeURIComponent("SadBoyFunzone MyFailedCollective AIArt GeminiAPI");</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Note: Direct image upload to X (Twitter) via client-side JS is not possible.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// This will pre-fill text and link back to the Funzone. Users would manually upload the image.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const xUrl = `https://twitter.com/intent/tweet?text=${sadBoyMessage}&amp;url=${encodeURIComponent(currentUrl)}&amp;hashtags=${hashtags}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.open(xUrl, '_blank');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function shareOnFacebook() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const currentUrl = window.location.href; // Get the current page URL</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const sadBoyMessage = encodeURIComponent("Just generated my ultimate Sad Boy persona in the MyFailedCollective Funzone! This is peak melancholy. Come see the chaos and generate your own! #SadBoyFunzone #MyFailedCollective #AIArt #GeminiAPI");</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Note: Facebook sharing also doesn't allow direct image uploads from client-side JS.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// This will share the page URL with the pre-filled text.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentUrl)}&amp;quote=${sadBoyMessage}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.open(facebookUrl, '_blank');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
